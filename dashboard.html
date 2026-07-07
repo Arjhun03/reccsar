@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h1>Dash</h1>
+        <nav>
+            <a class="active" href="#">Overview</a>
+            <a href="#">Projects</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div>
+                <p>Welcome back</p>
+                <h2>Dashboard Overview</h2>
+            </div>
+            <button type="button">New Report</button>
+        </header>
+
+        <section class="stats">
+            <article>
+                <span>Total Revenue</span>
+                <strong>$24,580</strong>
+                <p>+12% this month</p>
+            </article>
+            <article>
+                <span>Active Users</span>
+                <strong>1,248</strong>
+                <p>+8% this week</p>
+            </article>
+            <article>
+                <span>Open Tasks</span>
+                <strong>32</strong>
+                <p>6 due today</p>
+            </article>
+        </section>
+
+        <section class="content-grid">
+            <article class="panel large">
+                <div class="panel-header">
+                    <h3>Recent Activity</h3>
+                    <a href="#">View all</a>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Project</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Website Refresh</td>
+                            <td><span class="badge done">Completed</span></td>
+                            <td>Jul 06</td>
+                            <td>$4,200</td>
+                        </tr>
+                        <tr>
+                            <td>Mobile App</td>
+                            <td><span class="badge progress">In Progress</span></td>
+                            <td>Jul 05</td>
+                            <td>$8,900</td>
+                        </tr>
+                        <tr>
+                            <td>Brand Audit</td>
+                            <td><span class="badge pending">Pending</span></td>
+                            <td>Jul 03</td>
+                            <td>$1,750</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <article class="panel">
+                <div class="panel-header">
+                    <h3>Today</h3>
+                </div>
+                <ul class="tasks">
+                    <li>
+                        <input type="checkbox" checked>
+                        <span>Review analytics</span>
+                    </li>
+                    <li>
+                        <input type="checkbox">
+                        <span>Send client update</span>
+                    </li>
+                    <li>
+                        <input type="checkbox">
+                        <span>Plan next sprint</span>
+                    </li>
+                </ul>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
